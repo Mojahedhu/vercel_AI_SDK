@@ -1,5 +1,5 @@
 {
-  "name": "hello-world",
+  "name": "route-demo",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,15 +9,31 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@ai-sdk/elevenlabs": "^2.0.20",
+    "@ai-sdk/google": "^3.0.30",
+    "@ai-sdk/mcp": "^1.0.21",
+    "@ai-sdk/react": "^3.0.96",
+    "@google/generative-ai": "^0.24.1",
+    "@imagekit/next": "^2.1.5",
+    "@imagekit/nodejs": "^7.3.0",
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "@prisma/adapter-better-sqlite3": "^7.2.0",
+    "@prisma/client": "^7.2.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "ai": "^6.0.94",
+    "dotenv": "^17.3.1",
     "next": "16.0.3",
-    "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "prisma": "^7.2.0",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "zod": "^4.3.6"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "baseline-browser-mapping": "^2.9.19",
     "eslint": "^9",
     "eslint-config-next": "16.0.3",
     "tailwindcss": "^4",
